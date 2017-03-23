@@ -6,3 +6,9 @@
 ## Opinnäytetyön lisääminen sovellukseen
 * [Opinnäytetyön tekijä](https://github.com/Jonssi/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Profiilikuvaus-Jon-Sundberg) saatuaan toimivat tunnukset, lataa ohjaajan hyväksymän opinnäytetyön sovellukseen.
 * Lataamisen jälkeen, opiskelija tarkastaa että lataus on onnistunut ja hyväksyy muille asianomaisille lukuoikeuden opinnäytetyöhön.
+## Arviointiprosessi
+* Opinnäytetyön ohjaaja käy lukemassa opinnäytetyön ja antaa arvion sovellukseen
+* Opinnäytetyön tekijä käy itse arvioimassa oman opinnäytetyön sovellukseen
+* [Vertaisopiskelija](https://github.com/Jonssi/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Profiilikuvaus-Sbastian-Laksonen) käy arvioimassa opinnäytetyön sovellukseen
+* Sovellus laskee arviointien keskiarvon ja lähettää sen sähköpostilla ohjaavalle opettajalle ja opinnäytetyön tekijälle.
+  * Opinnäytetyön loppuarviointi tehdään arviointipalaverissa ohjaavan opettajan, työnantajan ja opiskelijan läsnäollessa.
