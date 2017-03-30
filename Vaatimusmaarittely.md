@@ -162,7 +162,7 @@ MocuUP: https://ninjamock.com/s/MR89H
 
 | Testi| Testin lähde| Kuka vastaa |
 | :-: | :-: | :-: |
-| [Kielen vaihtaminen](Testitapaus1) | [Kielen valinta](Ominaisuuskuvaus2)| |
+| [Lokalisaation vaihtaminen](Testitapaus1) | [Kielen valinta](Ominaisuuskuvaus2)| |
 | [Eri selainten yhteensopivuus](Testitapaus2) | [Arviointisivusto](Ominaisuuskuvaus1)| |
 | [Oikean keskiarvon laskeminen](Testitapaus3) | [Keskiarvon laskeminen](Ominaisuuskuvaus3)| |
 | [Sisäänkirjautuminen](Testitapaus4) | [Arviointisivusto](Ominaisuuskuvaus1)| |
