@@ -85,7 +85,8 @@ Tuotteen toimivuuden kannalta on vaadittava turvallinen ja helppo käyttö. Tuot
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-[Käyttötapaus1](Usecase1)
+[Opinnäytetyön luominen](Usecase1)
+[Opinnäytetyön itsearviointi](Usecase2)
 
 ![](http://i.imgur.com/xQjpEFp.png)
 
