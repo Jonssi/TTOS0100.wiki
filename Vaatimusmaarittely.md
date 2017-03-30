@@ -3,19 +3,17 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Asiakastarina](Vaatimusmaarittely#asiakastarina)
+* [Sidosryhmät ja profiilikuvaukset](Vaatimusmaarittely#sidosryhmät-stakeholders-ja-profiilikuvaukset-profile-descriptions)
+* [Sidosryhmäkuva](Vaatimusmaarittely#sidosryhmäkuva-stakeholder-map)
+* [Asiakaspolku](Vaatimusmaarittely#asiakaspolku-customer-journey)
+* [Yleinen käyttötapaus](Vaatimusmaarittely#yleiset-käyttötapaukset-general-use-cases)
+* [Yleiset toiminnalliset vaatimukset](Vaatimusmaarittely#palveluun-liittyvät-toiminnalliset-vaatimukset-functional-requirements)
+* [Yleiset ei-toiminnalliset vaatimukset](Vaatimusmaarittely#palveluun-liittyvät-ei-toiminnalliset-vaatimukset-non-functional-requirements)
+* [Palvelu MockUp](Vaatimusmaarittely#palvelu-mockup-prototyyppi)
+* [Tärkeimmät ominaisuudet](Vaatimusmaarittely#tärkeimmät-tunnistetut-ominaisuudet-features)
+* [Testitapaukset](Vaatimusmaarittely#testitapaukset)
+* [Lähteet](Vaatimusmaarittely#dokumentit-standardit-ja-lähteet)
 
 ## Johdatus
 
@@ -32,7 +30,7 @@ Sovelluksen tärkein ominaisuus olisi helppokäyttöisyys. Sovelluksen avulla pi
 
 ### Vaatimusmäärittelytyön tilaaja
 
-[Karo Saharinen](https://github.com/Jonssi/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Sahka) 
+[Karo Saharinen](Profiili1) 
 
 ### Vaatimusmäärittelyn toimittaja
 
@@ -49,11 +47,11 @@ Opinnäytetyö ladataa arviointisivustolle, jonka jälkeen kaikille opinnäytety
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 ### Arviointisovellusta käyttävät henkilöt:
-* Opiskelija: [Jon Sundberg](https://github.com/Jonssi/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Profiilikuvaus-Jon-Sundberg)
-* Vertaisopiskelija: [Sbastian Laksonen](https://github.com/Jonssi/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Profiilikuvaus-Sbastian-Laksonen)
-* Ohjaava opettaja1: [Pavel Kolmimarkka](https://github.com/Jonssi/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Profiilikuvaus-Pavel-Kolmimarkka)
-* Ohjaava opettaja2: [Jarppi Viinakanjoki](https://github.com/Jonssi/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Profiilikuvaus-Jarppi-Viinakanjoki)
-* Toimeksiantaja: [Usko Suihkari](https://github.com/Jonssi/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Profiilikuvaus-Usko-Suihkari)
+* Opiskelija: [Jon Sundberg](Profiili2)
+* Vertaisopiskelija: [Sbastian Laksonen](Profiili3)
+* Ohjaava opettaja1: [Pavel Kolmimarkka](Profiili4)
+* Ohjaava opettaja2: [Jarppi Viinakanjoki](Profiili5)
+* Toimeksiantaja: [Usko Suihkari](Profiili6)
 
 
 ## Sidosryhmäkuva (Stakeholder map)
@@ -86,7 +84,7 @@ Tuotteen toimivuuden kannalta on vaadittava turvallinen ja helppo käyttö. Tuot
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-# [Käyttötapaus1](https://github.com/Jonssi/TTOS0100/wiki/Usercase1)
+# [Käyttötapaus1](Usecase1)
 
 
 ![](http://i.imgur.com/xQjpEFp.png)
@@ -153,63 +151,24 @@ MocuUP: https://ninjamock.com/s/MR89H
 
 | Ominaisuus | Prioriteetti |
 | :-: | :-: |
-| [Arviointisivusto](https://github.com/Jonssi/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuuskuvaus1) | Korkea |
+| [Arviointisivusto](Ominaisuuskuvaus1) | Korkea |
 | [Kielen valinta](Ominaisuuskuvaus2) | Matala |
 | [Keskiarvon laskeminen](Ominaisuuskuvaus3) | Korkea |
 
 
+### Testitapaukset
 
-
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-### Ylläpito (Maintenance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
-ER-kaavio
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
-
-# Testauksen vaatimukset (Testing requirements)
-
-### Testattavuus
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-
-
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
+| Testi| Testin lähde| Kuka vastaa |
+| :-: | :-: | :-: |
+| [Kielen vaihtaminen](Testitapaus1) | [Kielen valinta](Ominaisuuskuvaus2)| |
+| [Eri selainten yhteensopivuus](Testitapaus2) | [Arviointisivusto](Ominaisuuskuvaus1)| |
+| [Oikean keskiarvon laskeminen](Testitapaus3) | [Keskiarvon laskeminen](Ominaisuuskuvaus3)| |
+| [Sisäänkirjautuminen](Testitapaus4) | [Arviointisivusto](Ominaisuuskuvaus1)| |
+| [Kirjautuminen ulos](Testitapaus5) | [Arviointisivusto](Ominaisuuskuvaus1)| |
 
 
 ### Dokumentit, standardit ja lähteet
 
-TÄHÄN JOTAIN SCHAIBAA!!!!
 
 *Lähteet*
 
