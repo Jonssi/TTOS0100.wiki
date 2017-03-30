@@ -146,8 +146,10 @@ Tuotteen toimivuuden kannalta on vaadittava turvallinen ja helppo käyttö. Tuot
 ## Palvelu MockUp-prototyyppi
 
 
-MocuUP: https://ninjamock.com/s/MR89H 
+MockUP: https://ninjamock.com/s/MR89H 
+
 [![](http://i.imgur.com/eQismdc.png)](https://ninjamock.com/s/MR89H)
+
 [![](http://i.imgur.com/1GUHcom.png)](https://ninjamock.com/s/MR89H)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
