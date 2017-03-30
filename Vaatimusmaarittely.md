@@ -89,7 +89,7 @@ Tuotteen toimivuuden kannalta on vaadittava turvallinen ja helppo käyttö. Tuot
 
 [Opinnäytetyön itsearviointi](Usecase2)
 
-![](http://i.imgur.com/xQjpEFp.png)
+![](http://i.imgur.com/ex2xaIA.png)
 
 ## Touchpoint
 
