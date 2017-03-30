@@ -1,4 +1,4 @@
-# Usercase1
+# Usecase1
 ## Sovellus
 * Opinnäytetyön [ohjaaja](https://github.com/Jonssi/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Profiilikuvaus-Pavel-Kolmimarkka) perustaa sovellukseen uuden aiheen opinnäytetyön ja sen tekijän nimellä.
 * Ohjaaja hakee koulun tunnuksilla kaikki henkilöt joilla käyttöoikeus opinnäytetyöhön sovelluksessa ja määrittää jokaiselle oikeudet.
