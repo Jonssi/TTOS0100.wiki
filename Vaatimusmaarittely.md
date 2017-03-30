@@ -93,7 +93,7 @@ Tuotteen toimivuuden kannalta on vaadittava turvallinen ja helppo käyttö. Tuot
 
 ## Touchpoint
 
-![](http://i.imgur.com/undefined.png)
+![](http://i.imgur.com/Uw5PKT9.png)
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
