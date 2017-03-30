@@ -8,6 +8,7 @@
 * [Sidosryhmäkuva](Vaatimusmaarittely#sidosryhmäkuva-stakeholder-map)
 * [Asiakaspolku](Vaatimusmaarittely#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus](Vaatimusmaarittely#yleiset-käyttötapaukset-general-use-cases)
+* [Touchpoint](Vaatimusmaarittely#Touchpoint)
 * [Yleiset toiminnalliset vaatimukset](Vaatimusmaarittely#palveluun-liittyvät-toiminnalliset-vaatimukset-functional-requirements)
 * [Yleiset ei-toiminnalliset vaatimukset](Vaatimusmaarittely#palveluun-liittyvät-ei-toiminnalliset-vaatimukset-non-functional-requirements)
 * [Palvelu MockUp](Vaatimusmaarittely#palvelu-mockup-prototyyppi)
@@ -84,10 +85,11 @@ Tuotteen toimivuuden kannalta on vaadittava turvallinen ja helppo käyttö. Tuot
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-# [Käyttötapaus1](Usecase1)
-
+[Käyttötapaus1](Usecase1)
 
 ![](http://i.imgur.com/xQjpEFp.png)
+
+## Touchpoint
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
